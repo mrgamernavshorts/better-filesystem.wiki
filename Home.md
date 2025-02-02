@@ -27,7 +27,7 @@ createfile(filename, filecontent)
 This will create a file.
 
 The `deletefile` function takes only 1 parameter:
-```python
+```python````
 deletefile(filepath)
 ```
 this will delete the file.
@@ -42,7 +42,16 @@ The `editfile` function takes 2 parameters:
 ```python
 editfile(filename, filecontent)
 ```
-It just calls the `createfile()` function inside it. this function is created for better Grammatical Understanding <span style="color: grey;">*or whateaver you call It.*</span>
+It appends the file or adds the content to a file. Here is an example code:
+```python
+editfile("test.txt", "line1\n")
+editfile("test.txt", "line2\n")
+``` 
+Output:
+```test.txt
+line1
+line2
+```
 
 The `move` function takes 2 parameters:
 ```python
